@@ -1,3 +1,4 @@
 [wrap-git]
 url = https://github.com/barbuk/vte
-revision = 65f7c60177dc38d430b7bea1dd1f3ab967136bdc
+revision = vte-0.84.3-termite
+depth = 1
